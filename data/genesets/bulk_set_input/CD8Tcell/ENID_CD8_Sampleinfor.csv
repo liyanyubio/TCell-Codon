@@ -1,0 +1,106 @@
+sampleID,tissueType,biosampleName,idenSignal
+01_0872,Blood,CD4/CD8 T cells,H3K27ac
+02_0276,Blood,CD4/CD8 T cells,H3K4me1
+02_0317,Blood,CD8 donor A,H3K4me1
+02_0318,Blood,CD8 donor C,H3K4me1
+03_0206,Blood,CD8pos_T,ATAC
+03_0207,Blood,CD8pos_T,ATAC
+03_0208,Blood,Central_memory_CD8pos_T,ATAC
+03_0209,Blood,Central_memory_CD8pos_T,ATAC
+03_0210,Blood,Effector_memory_CD8pos_T,ATAC
+03_0211,Blood,Effector_memory_CD8pos_T,ATAC
+03_0212,Blood,Naive_CD8_T,ATAC
+03_0213,Blood,Naive_CD8_T,ATAC
+03_0249,Blood,CD8pos_T,ATAC
+03_0250,Blood,Central_memory_CD8pos_T,ATAC
+03_0251,Blood,Central_memory_CD8pos_T,ATAC
+03_0252,Blood,Effector_memory_CD8pos_T,ATAC
+03_0253,Blood,Effector_memory_CD8pos_T,ATAC
+03_0254,Blood,Naive_CD8_T,ATAC
+03_0255,Blood,Naive_CD8_T,ATAC
+03_0288,Blood,CD8pos_T,ATAC
+03_0289,Blood,CD8pos_T,ATAC
+03_0290,Blood,Central_memory_CD8pos_T,ATAC
+03_0291,Blood,Central_memory_CD8pos_T,ATAC
+03_0292,Blood,Effector_memory_CD8pos_T,ATAC
+03_0293,Blood,Effector_memory_CD8pos_T,ATAC
+03_0294,Blood,Naive_CD8_T,ATAC
+03_0295,Blood,Naive_CD8_T,ATAC
+03_0322,Blood,CD8pos_T,ATAC
+03_0323,Blood,Central_memory_CD8pos_T,ATAC
+03_0324,Blood,Central_memory_CD8pos_T,ATAC
+03_0325,Blood,Effector_memory_CD8pos_T,ATAC
+03_0326,Blood,Effector_memory_CD8pos_T,ATAC
+03_0327,Blood,Naive_CD8_T,ATAC
+03_0328,Blood,Naive_CD8_T,ATAC
+03_1017,Blood,CD8 T cell,ATAC
+03_1018,Blood,CD8 T cell,ATAC
+03_1019,Blood,CD8 T cell,ATAC
+03_1020,Blood,CD8 T cell,ATAC
+03_1021,Blood,CD8 T cell,ATAC
+03_1022,Blood,CD8 T cell,ATAC
+03_1023,Blood,CD8 T cell,ATAC
+03_1024,Blood,CD8 T cell,ATAC
+03_1368,Blood,CD8+ T cell,ATAC
+03_1369,Blood,CD8+ T cell,ATAC
+03_1370,Blood,CD8+ T cell,ATAC
+03_1371,Blood,CD8+ T cell,ATAC
+03_1372,Blood,CD8+ T cell,ATAC
+03_1373,Blood,CD8+ T cell,ATAC
+04_0032,Blood,"CD8-positive, alpha-beta T cell male adult (37 years)",Dnase
+04_0064,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-4 for 48 hours",Dnase
+04_0066,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-7 for 48 hours",Dnase
+04_0078,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 100 ng/mL Interleukin-15 for 24 hours",Dnase
+04_0131,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour",Dnase
+04_0132,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-2 for 1 hour",Dnase
+04_0135,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-4 for 1 hour",Dnase
+04_0175,Blood,CD8-positive naive resting alpha-beta T cell male adult (24 years),Dnase
+04_0180,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 100 ng/mL Interleukin-4 for 4 hours",Dnase
+04_0184,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 100 ng/mL Interleukin-7 for 24 hours",Dnase
+04_0186,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-4 for 48 hours",Dnase
+04_0201,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-15 for 1 hour",Dnase
+04_0203,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-12 subunit alpha for 1 hour, 100 ng/mL Interleukin-12 subunit beta for 1 hour",Dnase
+04_0206,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-15 for 48 hours",Dnase
+04_0209,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 100 ng/mL Interleukin-7 for 4 hours",Dnase
+04_0210,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 100 ng/mL Interleukin-12 subunit alpha for 24 hours, 100 ng/mL Interleukin-12 subunit beta for 24 hours",Dnase
+04_0213,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours",Dnase
+04_0218,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-2 for 1 hour",Dnase
+04_0222,Blood,"CD8-positive, alpha-beta memory T cell male adult (30 years)",Dnase
+04_0226,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 50 U/mL Interleukin-2 for 48 hours",Dnase
+04_0227,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 50 U/mL Interleukin-2 for 1 hour",Dnase
+04_0229,Blood,"CD8-positive naive resting alpha-beta T cell male adult (42 years) treated with anti-CD3 and anti-CD28 coated beads for 16 hours, 50 U/mL Interleukin-2 for 16 hours",Dnase
+04_0231,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 100 ng/mL Interleukin-7 for 4 hours",Dnase
+04_0232,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 100 ng/mL Interleukin-15 for 4 hours",Dnase
+04_0236,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 100 ng/mL Interleukin-4 for 24 hours",Dnase
+04_0241,Blood,CD8-positive naive resting alpha-beta T cell male adult (30 years),Dnase
+04_0245,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 50 U/mL Interleukin-2 for 4 hours",Dnase
+04_0246,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 100 ng/mL Interleukin-15 for 4 hours",Dnase
+04_0254,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 100 ng/mL Interleukin-4 for 4 hours",Dnase
+04_0259,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-4 for 1 hour",Dnase
+04_0266,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 4 hours, 100 ng/mL Interleukin-12 subunit alpha for 4 hours, 100 ng/mL Interleukin-12 subunit beta for 4 hours",Dnase
+04_0339,Blood,CD8-positive naive resting alpha-beta T cell male adult (56 years),Dnase
+04_0343,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours",Dnase
+04_0360,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-2 for 48 hours",Dnase
+04_0363,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-15 for 48 hours",Dnase
+04_0364,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-7 for 1 hour",Dnase
+04_0574,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour, 100 ng/mL Interleukin-7 for 1 hour",Dnase
+04_0589,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-2 for 48 hours",Dnase
+04_0608,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours",Dnase
+04_0610,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 50 U/mL Interleukin-2 for 48 hours",Dnase
+04_0673,Blood,"CD8-positive, alpha-beta T cell male adult (42 years)",Dnase
+04_0688,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (38 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours",Dnase
+04_0700,Blood,"activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 48 hours, 100 ng/mL Interleukin-7 for 48 hours",Dnase
+04_0730,Blood,"CD8-positive, alpha-beta T cell female adult (34 years)",Dnase
+04_0737,Blood,"CD8-positive, alpha-beta T cell female adult (33 years)",Dnase
+04_0790,Blood,"CD8-positive, alpha-beta memory T cell male adult (24 years)",Dnase
+04_0864,Blood,"CD8-positive, alpha-beta T cell male adult (21 years)",Dnase
+04_0922,Blood,"CD8-positive, alpha-beta T cell male adult (21 years) treated with 7.5 ��g/kg G-CSF for 4 days",Dnase
+04_1105,Blood,"activated CD8-positive, alpha-beta memory T cell male adult (30 years) treated with 10 ng/mL Interleukin-2 , anti-CD3 and anti-CD28 coated beads",Dnase
+04_1158,Blood,"CD8-positive, alpha-beta memory T cell male adult (30 years)",Dnase
+04_1162,Blood,"CD8-positive, alpha-beta T cell male adult (21 years)",Dnase
+04_1175,Blood,"activated CD8-positive, alpha-beta T cell male adult (21 years) treated with 10 ng/mL Interleukin-2 , anti-CD3 and anti-CD28 coated beads",Dnase
+04_1195,Blood,CD8-positive naive resting alpha-beta T cell male adult (30 years),Dnase
+04_1224,Blood,"activated CD8-positive, alpha-beta T cell male adult (21 years) treated with anti-CD3 and anti-CD28 coated beads",Dnase
+06_0056,Lymphoid Tissue,CD8 lymphocyte,FAIRE
+06_0057,Lymphoid Tissue,CD8 lymphocyte,FAIRE
+06_0058,Lymphoid Tissue,CD8 lymphocyte,FAIRE

@@ -1,0 +1,19 @@
+name: tcell-vega
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python>=3.9
+  - pytorch>=1.13
+  - scanpy>=1.9
+  - pandas>=1.4
+  - numpy>=1.23
+  - scikit-learn>=1.1
+  - matplotlib>=3.6
+  - seaborn>=0.12
+  - scipy>=1.9
+  - statsmodels>=0.13
+  - pip:
+      - anndata>=0.8
+      # VEGA is not on PyPI; install from source:
+      - git+https://github.com/Lotfollahi-lab/VEGA.git

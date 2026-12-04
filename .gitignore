@@ -1,0 +1,47 @@
+# =============================================================================
+# .gitignore — TwoStage-Tcell-Annotation
+# =============================================================================
+
+# ---- Large raw / privacy-sensitive data (never commit; see data/README.md) --
+data/raw_counts/
+*.h5ad
+data/step2_vega/*.csv          # large Task1_*_filtered / TestData matrices
+
+# ---- Trained model weights & saved R workspaces (distributed externally) ----
+*.RData
+*.rds
+# NOTE: model/step2_vega/**/vega_params.pt (~16 MB each) IS tracked on purpose;
+#       only the >100 MB anndata.h5ad files are excluded.
+model/step2_vega/*/anndata.h5ad
+
+# ---- Intermediate results & caches ------------------------------------------
+results/
+*.RDataTmp
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- Logs --------------------------------------------------------------------
+*.log
+logs/
+
+# ---- R / RStudio local config -------------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+*.Rproj
+
+# ---- Python / conda local config ----------------------------------------------
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---- OS / editor junk ----------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
